@@ -36,6 +36,15 @@ a{color:inherit}
 .btn.p{background:var(--acc);border-color:var(--acc);color:#14100e}
 .btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 </style>
+<style>
+.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:18px}
+.sw .home{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;text-decoration:none;font-size:15px}
+.sw .seg{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+.sw .seg a{text-decoration:none;font-size:14px;font-weight:600;padding:6px 14px;border-radius:999px;color:var(--mute)}
+.sw .seg a:hover,.sw .seg a:focus-visible{color:var(--ink);background:rgba(169,139,255,.18);outline:none}
+.sw .seg a[aria-current]{background:var(--acc);color:#14100e}
+</style>
+<nav class="wrap sw" aria-label="Portfolio"><a class="home" href="../">Cüneyt Mehmet Ali</a><div class="seg"><a href="../concept-art/">Concept Art</a><a href="./" aria-current="page">Video</a></div></nav>
 <header class="wrap top">
   <div>
     <div class="who">Cüneyt Mehmet Ali · video editor &amp; motion designer</div>
