@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cüneyt Mehmet Ali — Concept Art</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a studio artist's site: quiet frame, loud art.
+   IDEA: a gallery wall in a dark room: one cover, one curated wall, one process page, one card with the artist's details.
+   PICTURE: Runebound full-bleed cover; an edge-to-edge mosaic where the best pieces take double space.
+   COLOUR and TYPE: black #09090b, ink white, a single violet #a98bff for actions; Syne for the name and titles, Inter for the rest.
+   LAYOUT: top bar, cover, work mosaic, process, about and contact. Nothing else. */
+:root{color-scheme:dark;--bg:#09090b;--panel:#131317;--ink:#f2f1f6;--mute:#9a98a6;--line:#24232b;--acc:#a98bff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Syne,Inter,sans-serif;font-weight:800;margin:0;line-height:1;letter-spacing:-.01em;text-wrap:balance}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1440px;margin:0 auto;padding:0 clamp(16px,3vw,40px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:fixed;inset:0 0 auto 0;z-index:6;transition:background .3s}
+.bar.solid{background:rgba(9,9,11,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.mark{font-family:Syne,sans-serif;font-weight:800;font-size:17px;text-decoration:none;white-space:nowrap}
+.bar nav{display:flex;gap:4px;overflow-x:auto}
+.bar nav a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:#cfcdd8;padding:8px 12px;border-radius:999px}
+.bar nav a:hover,.bar nav a:focus-visible{color:#fff;background:rgba(255,255,255,.08);outline:none}
+.bar nav a.p{background:var(--acc);color:#120a22}
+@media(max-width:560px){.mark{font-size:15px}.mark span{display:none}.bar nav a:not(.p){display:none}}
+</style>
+<header class="bar" id="bar"><div class="wrap"><a class="mark" href="#top">Cüneyt Mehmet Ali <span style="color:var(--mute);font-weight:600">· Concept Art</span></a><nav aria-label="Main"><a class="w" href="#work">Work</a><a href="#process">Process</a><a href="#sketchbook">Sketchbook</a><a href="#about">About</a><a href="https://www.artstation.com/antechinus">ArtStation</a><a class="p" href="#contact">Contact</a></nav></div></header>
+
+<style>
+.cover{position:relative;height:100svh;min-height:560px;max-height:1100px;overflow:hidden}
+.cover img{position:absolute;inset:0;width:100%;height:115%;object-fit:cover;object-position:60% 28%;will-change:transform}
+@keyframes drift{from{transform:scale(1.08)}to{transform:scale(1)}}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#09090b 2%,rgba(9,9,11,.15) 45%,rgba(9,9,11,.55) 100%),linear-gradient(90deg,rgba(9,9,11,.8),rgba(9,9,11,0) 55%)}
+.cover .wrap{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(36px,7vh,80px)}
+.role{font-weight:600;color:#cdbfff;font-size:15px;margin-bottom:14px}
+.cover h1{font-size:clamp(46px,9vw,148px);line-height:.92;max-width:9ch}
+.cover p{max-width:44ch;color:#d3d0dc;font-size:18px;margin:20px 0 0}
+.cap{position:absolute;right:clamp(16px,3vw,40px);bottom:clamp(36px,7vh,80px);z-index:1;font-size:13px;color:#b5b2c2;text-align:right}
+.cap b{display:block;color:#fff;font-family:Syne,sans-serif;font-size:16px}
+@media(max-width:700px){.cover img{object-position:66% 20%}.cap{display:none}}
+</style>
+<section class="cover" id="top">
+  <img src="i/runebound_2.jpg" alt="Runebound: a Viking warrior with a glowing runic shield and an axe">
+  <div class="wrap">
+    <div class="role">2D &amp; concept artist · character design · worldbuilding</div>
+    <h1>Cüneyt Mehmet Ali</h1>
+    <p>Characters built to be read in silhouette first and remembered after. Game designer at Metaphor Games, based in Izmir, open to remote.</p>
+  </div>
+  <div class="cap"><b>Runebound</b>Final colour</div>
+</section>
+
+<style>
+.work{padding-top:clamp(48px,6vw,90px)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px 24px;margin-bottom:20px}
+.top h2{font-size:clamp(32px,4vw,56px)}
+.top p{margin:0;color:var(--mute);max-width:46ch}
+.mosaic{display:flex;flex-wrap:wrap;gap:10px}
+.t{will-change:transform,opacity;transform-origin:50% 100%;position:relative;padding:0;border:0;background:#111;overflow:hidden;cursor:zoom-in;border-radius:4px;color:#fff;font:inherit;text-align:left;flex:none;aspect-ratio:var(--a)}
+.t img{width:100%;height:100%;object-fit:contain;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.t::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.75),rgba(0,0,0,0) 45%);opacity:0;transition:opacity .3s}
+.t span{position:absolute;left:14px;right:14px;bottom:12px;z-index:1;opacity:0;transform:translateY(6px);transition:.3s}
+.t span b{display:block;font-family:Syne,sans-serif;font-size:17px}
+.t span i{font-style:normal;font-size:13px;color:#d6d3df}
+.t:hover img,.t:focus-visible img{transform:scale(1.03)}
+.t:hover::after,.t:focus-visible::after,.t:hover span,.t:focus-visible span{opacity:1;transform:none}
+.t:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(max-width:520px){.mosaic{gap:6px}.t span{opacity:1;transform:none}.t::after{opacity:1}.t span b{font-size:14px}.t span i{display:none}}
+</style>
+<section class="wrap work" id="work">
+  <div class="top"><h2>Selected work</h2><p>Original characters and worlds. Click any piece to see it full size; arrow keys move through the set.</p></div>
+  <div class="mosaic" id="mosaic"></div>
+</section>
+
+<style>
+.proc{padding-top:clamp(64px,8vw,120px)}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center}
+.ba{will-change:transform;transform-origin:50% 50%;position:relative;aspect-ratio:3/2;overflow:hidden;border-radius:4px;background:#111;user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .o{clip-path:inset(0 0 0 var(--x,50%))}
+.ba .ln{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#fff;box-shadow:0 0 16px rgba(169,139,255,.9);pointer-events:none}
+.ba .ln::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--acc);color:#120a22;display:grid;place-items:center;font-weight:800}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize}
+.ba .l{position:absolute;top:14px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,.7);font-size:13px;font-weight:600}
+.proc h2{font-size:clamp(30px,3.6vw,50px)}
+.proc .lede{color:var(--mute);margin:14px 0 22px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.steps figure{margin:0}
+.steps img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#fff;border-radius:3px}
+.steps figcaption{font-size:12px;color:var(--mute);padding-top:6px}
+@media(max-width:860px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap proc" id="process">
+  <div class="pgrid">
+    <div class="ba" id="ba">
+      <img src="i/runebound_1.jpg" alt="Runebound line drawing">
+      <img class="o" src="i/runebound_2.jpg" alt="Runebound final colour">
+      <span class="l" style="left:14px">Line</span><span class="l" style="right:14px">Colour</span>
+      <div class="ln"></div>
+      <input type="range" min="0" max="100" value="50" id="rg" aria-label="Compare line drawing and final colour">
+    </div>
+    <div>
+      <h2>Silhouette first, colour last.</h2>
+      <p class="lede">Drag across Runebound to see the line pass under the final colour. Every character starts as a gesture, earns its props and costume, and only then gets light and material.</p>
+      <div class="steps">
+        <figure><img src="i/var1.jpg" alt="Gesture" loading="lazy"><figcaption>Gesture</figcaption></figure>
+        <figure><img src="i/var2.jpg" alt="Prop and pose" loading="lazy"><figcaption>Prop</figcaption></figure>
+        <figure><img src="i/var3.jpg" alt="Costume" loading="lazy"><figcaption>Costume</figcaption></figure>
+        <figure><img src="i/var4.jpg" alt="Final line" loading="lazy"><figcaption>Final line</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sk{padding-top:clamp(56px,7vw,96px)}
+.sk h2{font-size:clamp(28px,3.2vw,44px)}
+.sk .lede{color:var(--mute);margin:12px 0 22px;max-width:56ch}
+.skg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.skg figure{margin:0}
+.skg img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#6e6e6e;border-radius:4px}
+.skg figcaption{font-size:13px;color:var(--mute);padding-top:6px}
+</style>
+<section class="wrap sk" id="sketchbook">
+  <h2>Sketchbook</h2>
+  <p class="lede">Line studies before colour: silhouettes, action reads, creatures and vehicles.</p>
+  <div class="skg">
+    <figure><img src="i/spartan_4.jpg" alt="Action sketch of a charging hero" loading="lazy"><figcaption>The Spartan Front · action read</figcaption></figure>
+    <figure><img src="i/spartan_1.jpg" alt="Spartan silhouette and proportion studies" loading="lazy"><figcaption>The Spartan Front · silhouettes</figcaption></figure>
+    <figure><img src="i/turtle_line.jpg" alt="Line drawing of a giant sea turtle carrying a forested island" loading="lazy"><figcaption>Wander Inn · creature and environment</figcaption></figure>
+    <figure><img src="i/winged_line.jpg" alt="Line drawing of Azeras, a crowned winged figure" loading="lazy"><figcaption>Azeras · character line study</figcaption></figure>
+    <figure><img src="i/drill_1.jpg" alt="Armoured steam drill-train sketch" loading="lazy"><figcaption>Drill-Train · vehicle design</figcaption></figure>
+  </div>
+</section>
+
+<style>
+.about{padding-block:clamp(64px,8vw,120px) clamp(40px,5vw,72px)}
+.agrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,3vw,48px);border-top:1px solid var(--line);padding-top:clamp(28px,3vw,44px)}
+.about h2{font-size:clamp(26px,2.6vw,38px)}
+.about p{color:var(--mute);margin:14px 0 0}
+.about h3{font-size:15px;font-family:Inter,sans-serif;font-weight:600;color:var(--mute);margin-bottom:10px}
+.list{display:grid}
+.list div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.list span{color:var(--mute);white-space:nowrap;font-size:14px}
+form{display:grid;gap:10px}
+input,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);border-color:var(--acc)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.send{min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--acc);color:#120a22;font:600 16px Inter,sans-serif;cursor:pointer}
+.ghost{min-height:48px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.send:focus-visible,.ghost:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.note{font-size:13px;color:var(--mute);margin:0}
+.links{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;font-size:14px}
+@media(max-width:960px){.agrid{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding-block:22px}
+</style>
+<section class="wrap about" id="about">
+  <div class="agrid">
+    <div>
+      <h2>Drawing worlds, then designing the games they live in.</h2>
+      <p>2D and concept artist from Turkey, associate degree in graphic design from Izmir University of Economics (honors). As a game designer at Metaphor Games I think about how a character reads in play and how a 3D artist will build it, so my sheets come with turnarounds and clear shapes, not just a pretty pose.</p>
+      <div class="links"><a href="https://www.artstation.com/antechinus">ArtStation</a><a href="https://www.behance.net/cneytmehmetali">Behance</a><a href="https://www.linkedin.com/in/cnytma/">LinkedIn</a></div>
+    </div>
+    <div>
+      <h3>Credits</h3>
+      <div class="list">
+        <div><b>Mycelium Rain</b><span>Metaphor Games · in design</span></div>
+        <div><b>Cult of the Yellow King</b><span>Metaphor Games</span></div>
+        <div><b>Celestial Return</b><span>Metaphor Games</span></div>
+        <div><b>Ordalia Universe</b><span>Original IP</span></div>
+        <div><b>Freelance concept art</b><span>2022 – now</span></div>
+      </div>
+    </div>
+    <div id="contact">
+      <h3>Contact · cuneytmehmetali2004@gmail.com</h3>
+      <form id="f" novalidate>
+        <input id="fn" autocomplete="name" placeholder="Your name and studio" aria-label="Your name and studio">
+        <textarea id="fm" placeholder="Tell me about the role or project" aria-label="Message"></textarea>
+        <div class="row"><button class="send" type="submit">Write me an email</button><button class="ghost" id="cp" type="button">Copy address</button></div>
+        <p class="note" id="fs">Opens your email app with your message ready to send.</p>
+      </form>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">© Cüneyt Mehmet Ali · All artwork is my own.</div></footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:10;background:rgba(5,5,7,.96);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:clamp(12px,3vw,40px) clamp(60px,7vw,100px)}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain}
+.lb p{margin:0;color:#cfcdd8;font-size:14px;text-align:center}
+.lb p b{font-family:Syne,sans-serif;color:#fff;margin-right:8px}
+.lb button{position:absolute;min-width:48px;min-height:48px;border-radius:999px;border:1px solid #33313c;background:#141318;color:#eee;font:600 16px Inter,sans-serif;cursor:pointer}
+.lb .x{top:14px;right:14px;padding:0 16px}.lb .pv{left:12px;top:50%;transform:translateY(-50%)}.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+.lb button:focus-visible{outline:3px solid var(--acc)}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Artwork viewer"><button class="x" id="lx" type="button">Close</button><button class="pv" id="lp" type="button" aria-label="Previous">←</button><img id="li" alt=""><p id="lc"></p><button class="nx" id="ln" type="button" aria-label="Next">→</button></div>
+
+<script>
+{
+const A=[
+ {i:'ordalia_1',t:'Ordalia Universe',s:'The masked figure · ink',r:0.585,a:'Ink drawing of a bird-skull masked figure between candles'},
+ {i:'deadlock',t:'Deadlock Seven',s:'Front and back turnaround',r:1.792,a:'Character in a long orange coat with a mechanical head, front and back'},
+ {i:'runebound_2',t:'Runebound',s:'Character · final colour',r:1.5,a:'A Viking warrior with a glowing runic shield and an axe'},
+ {i:'turn_sheriff',t:'Sheriff cat',s:'Three-view turnaround',r:1.489,a:'Cat sheriff in uniform, three views'},
+ {i:'turn_feral',t:'Stray cat',s:'Three-view turnaround',r:1.773,a:'Orange cat character in torn clothes, three views'},
+ {i:'aether_1',t:'AETHER',s:'The gateway',r:1.334,a:'Violet landscape with a glowing portal'},
+ {i:'aether_2',t:'AETHER',s:'The far shore',r:2.389,a:'Misty violet mountains under a pale sun'}
+];
+const e=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+document.getElementById('mosaic').innerHTML=A.map((x,n)=>`<button class="t" style="--a:${+x.r}" type="button" data-n="${n}" aria-label="${e(x.t)}, ${e(x.s)}"><img src="i/${e(x.i)}.jpg" alt="${e(x.a)}" loading="${n<6?'eager':'lazy'}"><span><b>${e(x.t)}</b><i>${e(x.s)}</i></span></button>`).join('');
+const mo=document.getElementById('mosaic'),T=[...mo.children];
+const lay=()=>{const W=mo.clientWidth;if(W<=560){T.forEach(t=>{t.style.width=W+'px';t.style.height=Math.floor(W/ +t.style.getPropertyValue('--a'))+'px'});return}const g=W<=520?6:10,H=W<=520?170:W<900?260:400;const rows=[];let row=[],sum=0;
+ T.forEach(t=>{const a=+t.style.getPropertyValue('--a');row.push(t);sum+=a;if(sum*H+g*(row.length-1)>=W){rows.push(row);row=[];sum=0}});
+ if(row.length){if(row.length===1&&rows.length)rows[rows.length-1].push(...row);else rows.push(row)}
+ rows.forEach((r,k)=>{const s=r.reduce((x,t)=>x+ +t.style.getPropertyValue('--a'),0);let h=(W-g*(r.length-1))/s;if(k===rows.length-1&&row.length>1)h=Math.min(h,H);r.forEach(t=>{t.style.width=Math.floor(h*+t.style.getPropertyValue('--a'))+'px';t.style.height=Math.floor(h)+'px'})})};
+const ro=new ResizeObserver(lay);ro.observe(mo);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!RM){
+ const cimg=document.querySelector('.cover img'),cw=document.querySelector('.cover .wrap'),ba2=document.getElementById('ba'),st=[...document.querySelectorAll('.steps figure')];
+ let tick=false;
+ const fx=()=>{tick=false;const vh=innerHeight,y=scrollY;
+  if(y<vh*1.2){cimg.style.transform=`translate3d(0,${y*0.35}px,0) scale(${1.06+y/vh*0.08})`;cw.style.transform=`translate3d(0,${-y*0.18}px,0)`;cw.style.opacity=Math.max(0,1-y/(vh*0.7))}
+  T.forEach((t,i)=>{const r=t.getBoundingClientRect();if(r.bottom<-50||r.top>vh+50)return;const p=Math.min(1,Math.max(0,(vh-r.top)/(vh*0.55)));const q=1-p,side=(r.left+r.width/2)/innerWidth-0.5;
+   t.style.transform=`perspective(1400px) translate3d(0,${q*90}px,${-q*260}px) rotateX(${q*22}deg) rotateY(${-side*q*18}deg)`;t.style.opacity=0.15+0.85*p});
+  const r=ba2.getBoundingClientRect();if(r.top<vh&&r.bottom>0){const c=(r.top+r.height/2)/vh-0.5;ba2.style.transform=`perspective(1600px) rotateY(${c*-16}deg) rotateX(${c*8}deg) scale(${1-Math.abs(c)*0.06})`}
+  st.forEach((f,i)=>{const r=f.getBoundingClientRect();const p=Math.min(1,Math.max(0,(vh-r.top)/(vh*0.4)));f.style.transform=`perspective(900px) translate3d(0,${(1-p)*40}px,0) rotateY(${(1-p)*(i-1.5)*20}deg)`;f.style.opacity=0.2+0.8*p});
+ };
+ const req=()=>{if(!tick){tick=true;requestAnimationFrame(fx)}};
+ addEventListener('scroll',req,{passive:true});addEventListener('resize',req);setTimeout(fx,50);
+}
+
+const lb=document.getElementById('lb'),li=document.getElementById('li'),lc=document.getElementById('lc');let cur=0,last=null;
+const show=k=>{cur=(k+A.length)%A.length;const x=A[cur];li.src='i/'+x.i+'.jpg';li.alt=x.a;lc.innerHTML='<b>'+e(x.t)+'</b>'+e(x.s)};
+document.getElementById('mosaic').addEventListener('click',ev=>{const b=ev.target.closest('.t');if(!b)return;last=b;show(+b.dataset.n);lb.classList.add('on');document.getElementById('lx').focus()});
+const close=()=>{lb.classList.remove('on');li.removeAttribute('src');if(last)last.focus()};
+document.getElementById('lx').addEventListener('click',close);
+document.getElementById('lp').addEventListener('click',()=>show(cur-1));
+document.getElementById('ln').addEventListener('click',()=>show(cur+1));
+lb.addEventListener('click',ev=>{if(ev.target===lb)close()});
+document.addEventListener('keydown',ev=>{if(!lb.classList.contains('on'))return;if(ev.key==='Escape')close();if(ev.key==='ArrowRight')show(cur+1);if(ev.key==='ArrowLeft')show(cur-1)});
+const ba=document.getElementById('ba'),rg=document.getElementById('rg');rg.addEventListener('input',()=>ba.style.setProperty('--x',rg.value+'%'));
+const bar=document.getElementById('bar');const sb=()=>bar.classList.toggle('solid',scrollY>40);addEventListener('scroll',sb,{passive:true});sb();
+const M='cuneytmehmetali2004@gmail.com',cp=document.getElementById('cp');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(M);cp.textContent='Copied'}catch(_){cp.textContent='Select the address above'}setTimeout(()=>cp.textContent='Copy address',2200)});
+document.getElementById('f').addEventListener('submit',ev=>{ev.preventDefault();const n=document.getElementById('fn').value.trim(),m=document.getElementById('fm').value.trim();location.href='mailto:'+M+'?subject='+encodeURIComponent('Concept art'+(n?' – '+n:''))+'&body='+encodeURIComponent(m+(n?'\n\n'+n:''));document.getElementById('fs').textContent='If no email app opened, write to '+M+' directly.'});
+}
+</script>
+</body>
+</html>
