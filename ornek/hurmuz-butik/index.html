@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hürmüz Butik · Online katalog ve WhatsApp sipariş</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Hürmüz Butik: ürünleri inceleyin, sepete ekleyin, siparişinizi WhatsApp'tan gönderin.">
+<meta name="theme-color" content="#3e5a47">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>:root{--head:'Marcellus',serif;--body:'Manrope',sans-serif;--bg:#f5f6f1;--card:#ffffff;--ink:#1f2a22;--mute:#66736a;--c1:#3e5a47;--c2:#c9a66b;--on:#fff;--soft:#e6ebe2;--r:12px;--heroink:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.55}
+button,input,select,textarea{font:inherit;color:inherit}
+img{display:block;max-width:100%}
+a{color:inherit}
+.demo{background:var(--ink);color:var(--bg);text-align:center;font-size:12.5px;padding:7px 12px;letter-spacing:.2px}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid color-mix(in srgb,var(--ink) 9%,transparent)}
+.top .in{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px}
+.logo{font-family:var(--head);font-size:24px;font-weight:700;letter-spacing:.3px;white-space:nowrap}
+.logo small{display:block;font-family:var(--body);font-size:11.5px;font-weight:500;color:var(--mute);letter-spacing:.4px}
+.search{flex:1;max-width:340px;margin-left:auto;position:relative}
+.search input{width:100%;padding:10px 14px 10px 36px;border-radius:999px;border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);background:var(--card);outline:none}
+.search input:focus{border-color:var(--c1)}
+.search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);opacity:.5}
+.cartbtn{position:relative;border:0;background:var(--c1);color:var(--on);border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.cartbtn b{background:var(--on);color:var(--c1);border-radius:999px;min-width:22px;height:22px;display:inline-grid;place-items:center;font-size:12px;padding:0 6px}
+.hero{position:relative;min-height:340px;display:flex;align-items:flex-end;color:var(--heroink);overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.62))}
+.hero .in{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:48px 20px;width:100%}
+.hero h1{font-family:var(--head);font-size:clamp(34px,6vw,60px);line-height:1.05;margin-bottom:10px}
+.hero p{max-width:560px;font-size:17px;opacity:.95}
+.hero .ig{display:inline-flex;gap:6px;align-items:center;margin-top:16px;font-size:14px;font-weight:600;text-decoration:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:7px 14px;border-radius:999px}
+.perks{max-width:1180px;margin:0 auto;padding:18px 20px 0;display:flex;gap:10px;flex-wrap:wrap}
+.perks span{background:var(--soft);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:600}
+.how{max-width:1180px;margin:0 auto;padding:22px 20px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.how div{background:var(--card);border-radius:var(--r);padding:14px 16px;border:1px solid color-mix(in srgb,var(--ink) 8%,transparent);font-size:14px}
+.how b{display:block;font-family:var(--head);font-size:20px;color:var(--c1)}
+.cats{max-width:1180px;margin:0 auto;padding:26px 20px 6px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.cats button{border:1px solid color-mix(in srgb,var(--ink) 16%,transparent);background:var(--card);padding:9px 16px;border-radius:999px;cursor:pointer;font-weight:600;font-size:14px;white-space:nowrap}
+.cats button.on{background:var(--c1);color:var(--on);border-color:var(--c1)}
+.grid{max-width:1180px;margin:0 auto;padding:16px 20px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{background:var(--card);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;border:1px solid color-mix(in srgb,var(--ink) 7%,transparent);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -16px rgba(0,0,0,.35)}
+.ph{position:relative;aspect-ratio:4/5;background:var(--soft);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:10px;top:10px;background:var(--c2);color:#fff;font-size:11.5px;font-weight:800;padding:4px 9px;border-radius:999px;letter-spacing:.4px}
+.body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:9px;flex:1}
+.body h3{font-size:16px;font-weight:700;line-height:1.3}
+.body .d{font-size:13px;color:var(--mute)}
+.price{font-family:var(--head);font-size:22px;font-weight:700;color:var(--c1)}
+.opts{display:flex;gap:6px;flex-wrap:wrap}
+.opts select{flex:1;min-width:0;padding:8px 10px;border-radius:calc(var(--r) / 2 + 4px);border:1px solid color-mix(in srgb,var(--ink) 15%,transparent);background:var(--bg);font-size:13.5px}
+.add{margin-top:auto;border:0;background:var(--c1);color:var(--on);padding:11px;border-radius:calc(var(--r) / 2 + 6px);font-weight:700;cursor:pointer;transition:filter .15s}
+.add:hover{filter:brightness(1.12)}
+.add.ok{background:#1f9d55}
+.empty{grid-column:1/-1;text-align:center;color:var(--mute);padding:40px}
+.info{background:var(--soft)}
+.info .in{max-width:1180px;margin:0 auto;padding:44px 20px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+.info h2{font-family:var(--head);font-size:30px;margin-bottom:10px}
+.info dl{display:grid;gap:10px;font-size:15px}
+.info dt{font-size:11.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mute);font-weight:700}
+.wabig{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#fff;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:999px}
+footer{text-align:center;font-size:13px;color:var(--mute);padding:26px 20px 100px}
+.drawer{position:fixed;inset:0;z-index:50;display:none}
+.drawer.open{display:block}
+.drawer .bg{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.panel{position:absolute;right:0;top:0;bottom:0;width:min(420px,100%);background:var(--bg);display:flex;flex-direction:column;box-shadow:-20px 0 40px rgba(0,0,0,.2);animation:sl .25s ease}
+@keyframes sl{from{transform:translateX(40px);opacity:.4}to{transform:none;opacity:1}}
+.panel header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
+.panel header h2{font-family:var(--head);font-size:24px}
+.x{border:0;background:none;font-size:28px;cursor:pointer;line-height:1}
+.items{flex:1;overflow:auto;padding:12px 20px}
+.it{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding:12px 0;border-bottom:1px dashed color-mix(in srgb,var(--ink) 14%,transparent);align-items:center}
+.it img{width:64px;height:80px;object-fit:cover;border-radius:8px}
+.it h4{font-size:14.5px}
+.it small{color:var(--mute);font-size:12.5px}
+.qty{display:flex;align-items:center;gap:8px;margin-top:6px}
+.qty button{width:28px;height:28px;border-radius:50%;border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);background:var(--card);cursor:pointer;font-weight:700}
+.it .pr{font-weight:800;text-align:right}
+.form{padding:14px 20px;display:grid;gap:8px;border-top:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
+.form input,.form textarea,.form select{padding:10px 12px;border-radius:10px;border:1px solid color-mix(in srgb,var(--ink) 15%,transparent);background:var(--card);font-size:14px;width:100%}
+.form textarea{min-height:58px;resize:vertical}
+.tot{display:flex;justify-content:space-between;font-size:18px;font-weight:800;padding:4px 0}
+.send{border:0;background:#25d366;color:#fff;font-weight:800;padding:14px;border-radius:999px;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;gap:10px}
+.send:disabled{opacity:.45;cursor:not-allowed}
+.note{font-size:12px;color:var(--mute);text-align:center}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;display:none;align-items:center;gap:10px;background:#25d366;color:#fff;border:0;border-radius:999px;padding:13px 20px;font-weight:800;box-shadow:0 12px 28px rgba(0,0,0,.25);cursor:pointer}
+.fab.show{display:flex}
+@media(max-width:760px){.search{display:none}.how{grid-template-columns:1fr}.info .in{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:12px;padding:12px 12px 60px}.body{padding:10px}.body h3{font-size:14px}.price{font-size:18px}.body .d{display:none}.hero{min-height:280px}.logo{font-size:20px}}
+</style></head><body>
+<div class="demo">Bu sayfa Hürmüz Butik için hazırlanmış örnek bir tasarımdır. Ürün görselleri ve fiyatlar temsilidir.</div>
+<div class="top"><div class="in">
+ <div class="logo">Hürmüz Butik<small>Kadın giyim · Konak, Nilüfer</small></div>
+ <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Ürün ara (ör. triko, jean)"></label>
+ <button class="cartbtn" id="cartbtn" aria-label="Sepet">Sepet <b id="cnt">0</b></button>
+</div></div>
+<section class="hero"><img src="https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?auto=format&fit=crop&w=1600&h=700&q=70" alt=""><div class="in">
+ <h1>Hürmüz Butik</h1><p>Yeni sezon triko, elbise ve şal modelleri. Beğendiğini sepete ekle, siparişin WhatsApp hattımıza düşsün.</p>
+ <a class="ig" href="https://www.instagram.com/hurmuzbutik/" target="_blank" rel="noopener">Instagram · @hurmuzbutik</a>
+</div></section>
+<div class="perks"><span>✓ Kapıda ödeme ve havale</span><span>✓ Hızlı kargo</span><span>✓ Mağazadan teslim alabilirsiniz</span></div>
+<div class="how"><div><b>1</b>Ürünü, rengini ve bedenini seçin</div><div><b>2</b>Sepete ekleyin, adetleri düzenleyin</div><div><b>3</b>“WhatsApp ile sipariş ver”e dokunun, siparişiniz hazır mesaj olarak bize gelsin</div></div>
+<nav class="cats" id="cats" aria-label="Kategoriler"></nav>
+<main class="grid" id="grid"></main>
+<section class="info"><div class="in">
+ <div><h2>Mağazamız</h2><dl>
+  <div><dt>Adres</dt><dd>Konak Mah. Konak Cad. No:49, Nilüfer / Bursa</dd></div>
+  <div><dt>Çalışma</dt><dd>Mağaza + WhatsApp sipariş hattı</dd></div>
+  <div><dt>WhatsApp</dt><dd>0537 433 00 33</dd></div></dl></div>
+ <div><a class="wabig" href="https://wa.me/905374330033" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.2-.6-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.7A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></svg> WhatsApp'tan yazın</a></div>
+</div></section>
+<footer>© Hürmüz Butik · Bursa</footer>
+<button class="fab" id="fab"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.2-.6-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.7A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></svg><span id="fabn"></span></button>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Sepet"><div class="bg" id="bg"></div><div class="panel">
+ <header><h2>Sepetim</h2><button class="x" id="x" aria-label="Kapat">×</button></header>
+ <div class="items" id="items"></div>
+ <div class="form">
+  <div class="tot"><span>Toplam</span><span id="tot">0 TL</span></div>
+  <input id="ad" placeholder="Ad soyad (isteğe bağlı)" autocomplete="name">
+  <textarea id="adr" placeholder="Teslimat adresi (isteğe bağlı)" autocomplete="street-address"></textarea>
+  <select id="pay" aria-label="Teslimat ve ödeme"><option>Kargo ile, kapıda ödeme</option><option>Kargo ile, havale / EFT</option><option>Mağazadan teslim alacağım</option></select>
+  <button class="send" id="send"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.8.4 3.5 3.5 0 0 0-1.1 2.6 6 6 0 0 0 1.3 3.2 13.8 13.8 0 0 0 5.3 4.7c2 .8 2.7.9 3.7.8a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.2-.6-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.1 24l6.3-1.7A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></svg> WhatsApp ile sipariş ver</button>
+  <p class="note">Siparişiniz WhatsApp'ta hazır mesaj olarak açılır, göndermeden önce düzenleyebilirsiniz.</p>
+ </div></div></div>
+<script>const DATA={"slug": "hurmuz-butik", "name": "Hürmüz Butik", "wa": "905374330033", "products": [{"n": "Triko takım", "c": "Triko", "p": 1450, "img": "photo-1610288311735-39b7facbd095", "col": ["Ekru", "Vizon", "Siyah"], "sz": ["Standart"], "d": "Yeni sezon, yumuşak triko takım.", "new": 1, "src": "https://images.unsplash.com/photo-1610288311735-39b7facbd095?auto=format&fit=crop&w=700&h=875&q=70"}, {"n": "Uzun triko hırka", "c": "Triko", "p": 990, "img": "photo-1758981400268-1181291b9503", "col": ["Kahve", "Gri"], "sz": ["Standart"], "d": "Uzun boy, cepli hırka.", "src": "https://images.unsplash.com/photo-1758981400268-1181291b9503?auto=format&fit=crop&w=700&h=875&q=70"}, {"n": "Örgü kazak", "c": "Triko", "p": 790, "img": "photo-1574201635302-388dd92a4c3f", "col": ["Krem", "Bordo"], "sz": ["Standart"], "d": "Kalın örgü, rahat kalıp.", "src": "https://images.unsplash.com/photo-1574201635302-388dd92a4c3f?auto=format&fit=crop&w=700&h=875&q=70"}, {"n": "Uzun elbise", "c": "Elbise", "p": 1250, "img": "photo-1571513800374-df1bbe650e56", "col": ["Siyah", "Zümrüt"], "sz": ["36", "38", "40", "42", "44"], "d": "Akışkan kumaş, maksi boy.", "src": "https://images.unsplash.com/photo-1571513800374-df1bbe650e56?auto=format&fit=crop&w=700&h=875&q=70"}, {"n": "Davet elbisesi", "c": "Elbise", "p": 1890, "img": "photo-1539109136881-3be0616acf4b", "col": ["Bordo", "Lacivert"], "sz": ["36", "38", "40", "42"], "d": "Özel davetler için şık model.", "new": 1, "src": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&h=875&q=70"}, {"n": "Tunik", "c": "Elbise", "p": 850, "img": "photo-1626386699888-b8865823b279", "col": ["Bej", "Haki"], "sz": ["S", "M", "L", "XL"], "d": "Pantolonla kombinlenen uzun tunik.", "src": "https://images.unsplash.com/photo-1626386699888-b8865823b279?auto=format&fit=crop&w=700&h=875&q=70"}, {"n": "Kaşe kaban", "c": "Dış giyim", "p": 2650, "img": "photo-1539533018447-63fcce2678e3", "col": ["Camel", "Siyah"], "sz": ["36", "38", "40", "42"], "d": "Astarlı, uzun kaşe kaban.", "src": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=700&h=875&q=70"}, {"n": "Bol paça pantolon", "c": "Alt giyim", "p": 790, "img": "photo-1687825515654-23620796760c", "col": ["Siyah", "Bej", "Gri"], "sz": ["36", "38", "40", "42", "44"], "d": "Yüksek bel, geniş paça.", "src": "https://images.unsplash.com/photo-1687825515654-23620796760c?auto=format&fit=crop&w=700&h=875&q=70"}, {"n": "Şal / eşarp", "c": "Şal & Eşarp", "p": 390, "img": "photo-1562347174-7370ad83dc47", "col": ["Pudra", "Bej", "Siyah", "Haki"], "sz": ["Tek ebat"], "d": "Yumuşak dokulu, kaymayan şal.", "src": "https://images.unsplash.com/photo-1562347174-7370ad83dc47?auto=format&fit=crop&w=700&h=875&q=70"}]};
+const S=DATA, TL=n=>n.toLocaleString('tr-TR')+' TL', KEY='katalog-'+S.slug;
+let cart=JSON.parse(localStorage.getItem(KEY)||'[]'), cat='Tümü', q='';
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cats=['Tümü',...new Set(S.products.map(p=>p.c))];
+function renderCats(){$('#cats').innerHTML=cats.map(c=>`<button class="${c===cat?'on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}
+function renderGrid(){
+ const list=S.products.map((p,i)=>({...p,i})).filter(p=>(cat==='Tümü'||p.c===cat)&&(p.n+' '+p.d+' '+p.c).toLocaleLowerCase('tr').includes(q));
+ $('#grid').innerHTML=list.length?list.map(p=>`<article class="card"><div class="ph"><img loading="lazy" src="${p.src}" alt="${esc(p.n)}">${p.new?'<span class="badge">YENİ</span>':''}</div>
+ <div class="body"><h3>${esc(p.n)}</h3><p class="d">${esc(p.d)}</p><div class="price">${TL(p.p)}</div>
+ <div class="opts"><select aria-label="Renk" id="c${p.i}">${p.col.map(c=>`<option>${esc(c)}</option>`).join('')}</select>
+ <select aria-label="Beden" id="s${p.i}">${p.sz.map(c=>`<option>${esc(c)}</option>`).join('')}</select></div>
+ <button class="add" data-i="${p.i}">Sepete ekle</button></div></article>`).join(''):'<p class="empty">Aradığınız ürün bulunamadı.</p>';
+}
+function save(){localStorage.setItem(KEY,JSON.stringify(cart));renderCart()}
+function renderCart(){
+ const n=cart.reduce((a,b)=>a+b.q,0), t=cart.reduce((a,b)=>a+b.q*S.products[b.i].p,0);
+ $('#cnt').textContent=n;$('#fabn').textContent=n+' ürün · '+TL(t);$('#fab').classList.toggle('show',n>0);
+ $('#items').innerHTML=cart.length?cart.map((c,k)=>{const p=S.products[c.i];return `<div class="it"><img src="${p.src}" alt=""><div><h4>${esc(p.n)}</h4><small>${esc(c.c)} · ${esc(c.s)}</small>
+ <div class="qty"><button data-k="${k}" data-d="-1" aria-label="Azalt">−</button><span>${c.q}</span><button data-k="${k}" data-d="1" aria-label="Arttır">+</button></div></div><div class="pr">${TL(p.p*c.q)}</div></div>`}).join(''):'<p class="empty">Sepetiniz boş. Ürünlerden seçip “Sepete ekle”ye dokunun.</p>';
+ $('#tot').textContent=TL(t);$('#send').disabled=!n;
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.c!==undefined){cat=b.dataset.c;renderCats();renderGrid()}
+ else if(b.classList.contains('add')){const i=+b.dataset.i,c=$('#c'+i).value,s=$('#s'+i).value;const f=cart.find(x=>x.i===i&&x.c===c&&x.s===s);f?f.q++:cart.push({i,c,s,q:1});save();b.textContent='Sepete eklendi ✓';b.classList.add('ok');setTimeout(()=>{b.textContent='Sepete ekle';b.classList.remove('ok')},1200)}
+ else if(b.dataset.k!==undefined){const c=cart[+b.dataset.k];c.q+=+b.dataset.d;if(c.q<1)cart.splice(+b.dataset.k,1);save()}
+});
+$('#q').addEventListener('input',e=>{q=e.target.value.toLocaleLowerCase('tr').trim();renderGrid()});
+const open=()=>{$('#drawer').classList.add('open')},close=()=>{$('#drawer').classList.remove('open')};
+$('#cartbtn').onclick=open;$('#fab').onclick=open;$('#x').onclick=close;$('#bg').onclick=close;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('#send').onclick=()=>{
+ const name=$('#ad').value.trim(),adr=$('#adr').value.trim(),pay=$('#pay').value;
+ let m=`Merhaba ${S.name}, katalogdan sipariş vermek istiyorum:\n\n`;
+ cart.forEach((c,k)=>{const p=S.products[c.i];m+=`${k+1}) ${p.n} – ${c.c} / ${c.s} – ${c.q} adet – ${TL(p.p*c.q)}\n`});
+ m+=`\nToplam: ${$('#tot').textContent}\n`;
+ if(name)m+=`Ad Soyad: ${name}\n`; if(adr)m+=`Adres: ${adr}\n`; m+=`Teslimat / ödeme: ${pay}`;
+ window.open('https://wa.me/'+S.wa+'?text='+encodeURIComponent(m),'_blank','noopener');
+};
+renderCats();renderGrid();renderCart();
+</script>
+</body></html>
